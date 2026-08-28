@@ -1,0 +1,11 @@
+# 의존성 없음 — 혹시 도구를 붙일 때를 위해
+node_modules/
+
+# 시험 중에 찍히는 화면
+*.png
+!docs/**/*.png
+
+# 운영체제
+Thumbs.db
+desktop.ini
+.DS_Store
